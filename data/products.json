@@ -1,0 +1,763 @@
+[
+  {
+    "product_id": "LAP001",
+    "name": "NovaBook Pro 15",
+    "category": "laptop",
+    "brand": "NovaTech",
+    "price": 55000,
+    "description": "Lightweight laptop for software development, multitasking and everyday professional use.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "processor": "Core i5",
+      "battery_hours": 8,
+      "weight_kg": 1.6
+    }
+  },
+  {
+    "product_id": "LAP002",
+    "name": "NovaBook Air 14",
+    "category": "laptop",
+    "brand": "NovaTech",
+    "price": 48000,
+    "description": "Portable laptop for students, browsing, office work and online classes.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "processor": "Core i5",
+      "battery_hours": 10,
+      "weight_kg": 1.4
+    }
+  },
+  {
+    "product_id": "LAP003",
+    "name": "Vertex Creator 16",
+    "category": "laptop",
+    "brand": "Vertex",
+    "price": "82000",
+    "description": "Performance laptop for programming, content creation and demanding multitasking.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "processor": "Core i7",
+      "battery_hours": 6,
+      "weight_kg": 2.0
+    }
+  },
+  {
+    "product_id": "LAP004",
+    "name": "AsterBook Student 15",
+    "category": "laptop",
+    "brand": "Aster",
+    "price": 38000,
+    "description": "Budget-friendly laptop for students, documents, video calls and web browsing.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "processor": "Ryzen 5",
+      "battery_hours": 7,
+      "weight_kg": 1.8
+    }
+  },
+  {
+    "product_id": "LAP005",
+    "name": "Orion Gaming 15",
+    "category": "laptop",
+    "brand": "Orion",
+    "price": 76000,
+    "description": "Gaming laptop with dedicated graphics for gaming, development and creative workloads.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "processor": "Core i7",
+      "battery_hours": 5,
+      "weight_kg": 2.4
+    }
+  },
+  {
+    "product_id": "LAP006",
+    "name": "PineBook Office 14",
+    "category": "laptop",
+    "brand": "Pine",
+    "price": 44500,
+    "description": "Everyday office laptop for spreadsheets, presentations, email and meetings.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "processor": "Ryzen 5",
+      "battery_hours": 9,
+      "weight_kg": 1.5
+    }
+  },
+  {
+    "product_id": "LAP007",
+    "name": "Vertex Pro 14",
+    "category": "laptop",
+    "brand": "Vertex",
+    "price": 69000,
+    "description": "Compact professional laptop for coding, multitasking and travel.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "processor": "Core i5",
+      "battery_hours": 11,
+      "weight_kg": 1.3
+    }
+  },
+  {
+    "product_id": "LAP008",
+    "name": "AsterBook Max 15",
+    "category": "laptop",
+    "brand": "Aster",
+    "price": 62000,
+    "description": "Large-screen laptop for productivity, study and moderate creative work.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "processor": "Ryzen 7",
+      "battery_hours": 7,
+      "weight_kg": 1.9
+    }
+  },
+  {
+    "product_id": "LAP009",
+    "name": "NovaBook Essential",
+    "category": "laptop",
+    "brand": "NovaTech",
+    "price": 32000,
+    "description": "Entry-level laptop for browsing, streaming and basic office tasks.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "processor": "Core i3",
+      "battery_hours": 6,
+      "weight_kg": 1.7
+    }
+  },
+  {
+    "product_id": "LAP010",
+    "name": "Orion Studio 15",
+    "category": "laptop",
+    "brand": "Orion",
+    "price": 91000,
+    "description": "High-performance laptop for video editing, programming and intensive multitasking.",
+    "specifications": {
+      "ram_gb": 32,
+      "storage_gb": 1024,
+      "processor": "Core i7",
+      "battery_hours": 6,
+      "weight_kg": 2.1
+    }
+  },
+  {
+    "product_id": "LAP011",
+    "name": "PineBook Go 13",
+    "category": "laptop",
+    "brand": "Pine",
+    "price": 52000,
+    "description": "Thin and light laptop for students and professionals who travel frequently.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "processor": "Ryzen 5",
+      "battery_hours": 12,
+      "weight_kg": 1.2
+    }
+  },
+  {
+    "product_id": "LAP012",
+    "name": "Vertex Workstation 16",
+    "category": "laptop",
+    "brand": "Vertex",
+    "price": 115000,
+    "description": "Workstation-style laptop for engineering applications and demanding development workloads.",
+    "specifications": {
+      "ram_gb": 32,
+      "storage_gb": 2048,
+      "processor": "Core i9",
+      "battery_hours": 5,
+      "weight_kg": 2.5
+    }
+  },
+  {
+    "product_id": "LAP013",
+    "name": "AsterBook Flex 14",
+    "category": "laptop",
+    "brand": "Aster",
+    "price": 58000,
+    "description": "Convertible touchscreen laptop for note-taking, presentations and everyday productivity.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "processor": "Core i5",
+      "battery_hours": 9,
+      "weight_kg": 1.5
+    }
+  },
+  {
+    "product_id": "LAP014",
+    "name": "NovaBook Pro 14",
+    "category": "laptop",
+    "brand": "NovaTech",
+    "price": 73500,
+    "description": "Portable high-performance laptop for developers and business users.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "processor": "Ryzen 7",
+      "battery_hours": 10,
+      "weight_kg": 1.4
+    }
+  },
+  {
+    "product_id": "LAP015",
+    "name": "PineBook Basic 15",
+    "category": "laptop",
+    "brand": "Pine",
+    "price": 27500,
+    "description": "Affordable laptop for basic browsing, documents and online learning.",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 256,
+      "processor": "Core i3",
+      "battery_hours": 5,
+      "weight_kg": 1.9
+    }
+  },
+  {
+    "product_id": "PHN001",
+    "name": "Aster One 5G",
+    "category": "smartphone",
+    "brand": "Aster",
+    "price": 22999,
+    "description": "5G smartphone with a high-resolution camera for everyday photography and social media.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "camera_mp": 50,
+      "battery_mah": 5000,
+      "display_inches": 6.6
+    }
+  },
+  {
+    "product_id": "PHN002",
+    "name": "Nova Pixelate X",
+    "category": "smartphone",
+    "brand": "NovaTech",
+    "price": 34999,
+    "description": "Camera-focused smartphone for portraits, travel photography and video recording.",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "camera_mp": 64,
+      "battery_mah": 4800,
+      "display_inches": 6.7
+    }
+  },
+  {
+    "product_id": "PHN003",
+    "name": "Orion Mini 5G",
+    "category": "smartphone",
+    "brand": "Orion",
+    "price": 17999,
+    "description": "Compact budget smartphone for communication, streaming and daily apps.",
+    "specifications": {
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "camera_mp": 50,
+      "battery_mah": 5000,
+      "display_inches": 6.3
+    }
+  },
+  {
+    "product_id": "PHN004",
+    "name": "Vertex Ultra",
+    "category": "smartphone",
+    "brand": "Vertex",
+    "price": 69999,
+    "description": "Premium smartphone with advanced cameras, fast performance and a vivid display.",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "camera_mp": 108,
+      "battery_mah": 5000,
+      "display_inches": 6.8
+    }
+  },
+  {
+    "product_id": "PHN005",
+    "name": "Pine Note 5G",
+    "category": "smartphone",
+    "brand": "Pine",
+    "price": 14999,
+    "description": "Affordable smartphone with a large battery for everyday use and long screen time.",
+    "specifications": {
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "camera_mp": 50,
+      "battery_mah": 6000,
+      "display_inches": 6.7
+    }
+  },
+  {
+    "product_id": "PHN006",
+    "name": "Aster One Lite",
+    "category": "smartphone",
+    "brand": "Aster",
+    "price": 11999,
+    "description": "Entry-level smartphone for calls, messaging, browsing and light applications.",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "camera_mp": 13,
+      "battery_mah": 5000,
+      "display_inches": 6.5
+    }
+  },
+  {
+    "product_id": "PHN007",
+    "name": "Nova Pixelate Pro",
+    "category": "smartphone",
+    "brand": "NovaTech",
+    "price": 44999,
+    "description": "Smartphone designed for photography, multitasking and high-quality video.",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "camera_mp": 64,
+      "battery_mah": 5000,
+      "display_inches": 6.7
+    }
+  },
+  {
+    "product_id": "PHN008",
+    "name": "Orion Power 5G",
+    "category": "smartphone",
+    "brand": "Orion",
+    "price": 25999,
+    "description": "Performance-oriented 5G smartphone with a large battery and generous storage.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "camera_mp": 50,
+      "battery_mah": 6000,
+      "display_inches": 6.7
+    }
+  },
+  {
+    "product_id": "PHN009",
+    "name": "Vertex Fold Mini",
+    "category": "smartphone",
+    "brand": "Vertex",
+    "price": 89999,
+    "description": "Premium foldable smartphone for productivity, multitasking and media.",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "camera_mp": 50,
+      "battery_mah": 4500,
+      "display_inches": 7.1
+    }
+  },
+  {
+    "product_id": "PHN010",
+    "name": "Pine Snap 5G",
+    "category": "smartphone",
+    "brand": "Pine",
+    "price": 19999,
+    "description": "Mid-range smartphone with a versatile camera and smooth everyday performance.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "camera_mp": 50,
+      "battery_mah": 5000,
+      "display_inches": 6.6
+    }
+  },
+  {
+    "product_id": "PHN011",
+    "name": "Aster Max Camera",
+    "category": "smartphone",
+    "brand": "Aster",
+    "price": 28999,
+    "description": "Photography-oriented smartphone with large storage and a detailed camera system.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "camera_mp": 64,
+      "battery_mah": 5200,
+      "display_inches": 6.7
+    }
+  },
+  {
+    "product_id": "PHN012",
+    "name": "Nova Pixelate Basic",
+    "category": "smartphone",
+    "brand": "NovaTech",
+    "price": 9999,
+    "description": "Low-cost smartphone for essential apps, calls and basic photography.",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "camera_mp": 13,
+      "battery_mah": 5000,
+      "display_inches": 6.5
+    }
+  },
+  {
+    "product_id": "PHN013",
+    "name": "Orion Flagship Z",
+    "category": "smartphone",
+    "brand": "Orion",
+    "price": 74999,
+    "description": "Flagship smartphone for demanding apps, premium photography and gaming.",
+    "specifications": {
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "camera_mp": 108,
+      "battery_mah": 5200,
+      "display_inches": 6.8
+    }
+  },
+  {
+    "product_id": "PHN014",
+    "name": "Vertex Creator Phone",
+    "category": "smartphone",
+    "brand": "Vertex",
+    "price": 52999,
+    "description": "Smartphone for mobile content creation, video capture and heavy multitasking.",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "camera_mp": 64,
+      "battery_mah": 5000,
+      "display_inches": 6.7
+    }
+  },
+  {
+    "product_id": "PHN015",
+    "name": "Pine Mini",
+    "category": "smartphone",
+    "brand": "Pine",
+    "price": 8499,
+    "description": "Simple entry-level smartphone for calling, messaging and light browsing.",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "camera_mp": 8,
+      "battery_mah": 4500,
+      "display_inches": 6.4
+    }
+  },
+  {
+    "product_id": "HDP001",
+    "name": "Nova Quiet ANC",
+    "category": "headphones",
+    "brand": "NovaTech",
+    "price": 2799,
+    "description": "Over-ear wireless headphones with active noise cancellation for commuting and focused work.",
+    "specifications": {
+      "type": "over-ear",
+      "anc": true,
+      "battery_hours": 30,
+      "connectivity": "Bluetooth"
+    }
+  },
+  {
+    "product_id": "HDP002",
+    "name": "Aster Bass Wireless",
+    "category": "headphones",
+    "brand": "Aster",
+    "price": 1499,
+    "description": "Wireless over-ear headphones with enhanced bass for music and casual listening.",
+    "specifications": {
+      "type": "over-ear",
+      "anc": false,
+      "battery_hours": 24,
+      "connectivity": "Bluetooth"
+    }
+  },
+  {
+    "product_id": "HDP003",
+    "name": "Vertex Studio ANC",
+    "category": "headphones",
+    "brand": "Vertex",
+    "price": 6499,
+    "description": "Noise-cancelling headphones for calls, travel and focused listening.",
+    "specifications": {
+      "type": "over-ear",
+      "anc": true,
+      "battery_hours": 40,
+      "connectivity": "Bluetooth"
+    }
+  },
+  {
+    "product_id": "HDP004",
+    "name": "Pine Sport Buds",
+    "category": "headphones",
+    "brand": "Pine",
+    "price": 999,
+    "description": "Lightweight wireless earbuds for workouts and everyday listening.",
+    "specifications": {
+      "type": "in-ear",
+      "anc": false,
+      "battery_hours": 18,
+      "connectivity": "Bluetooth"
+    }
+  },
+  {
+    "product_id": "HDP005",
+    "name": "Orion Travel Pro",
+    "category": "headphones",
+    "brand": "Orion",
+    "price": 4999,
+    "description": "Foldable wireless headphones with active noise cancellation for frequent travellers.",
+    "specifications": {
+      "type": "over-ear",
+      "anc": true,
+      "battery_hours": 35,
+      "connectivity": "Bluetooth"
+    }
+  },
+  {
+    "product_id": "HDP006",
+    "name": "Aster Wired Clear",
+    "category": "headphones",
+    "brand": "Aster",
+    "price": 699,
+    "description": "Wired in-ear headphones with microphone for calls and online classes.",
+    "specifications": {
+      "type": "in-ear",
+      "anc": false,
+      "battery_hours": 0,
+      "connectivity": "3.5mm wired"
+    }
+  },
+  {
+    "product_id": "HDP007",
+    "name": "Nova Air Buds",
+    "category": "headphones",
+    "brand": "NovaTech",
+    "price": 2299,
+    "description": "Compact wireless earbuds for podcasts, calls and daily commuting.",
+    "specifications": {
+      "type": "in-ear",
+      "anc": false,
+      "battery_hours": 22,
+      "connectivity": "Bluetooth"
+    }
+  },
+  {
+    "product_id": "HDP008",
+    "name": "Vertex Gaming Headset",
+    "category": "headphones",
+    "brand": "Vertex",
+    "price": 3299,
+    "description": "Over-ear gaming headset with microphone for multiplayer games and voice chat.",
+    "specifications": {
+      "type": "over-ear",
+      "anc": false,
+      "battery_hours": 0,
+      "connectivity": "3.5mm wired"
+    }
+  },
+  {
+    "product_id": "TAB001",
+    "name": "Aster Tab 10",
+    "category": "tablet",
+    "brand": "Aster",
+    "price": 18999,
+    "description": "Tablet for reading, online classes, video streaming and everyday productivity.",
+    "specifications": {
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "display_inches": 10.4,
+      "processor": "Core M",
+      "battery_hours": 10
+    }
+  },
+  {
+    "product_id": "TAB002",
+    "name": "Nova Tab Pro",
+    "category": "tablet",
+    "brand": "NovaTech",
+    "price": 32999,
+    "description": "Productivity tablet for note-taking, multitasking and media consumption.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inches": 11.0,
+      "processor": "Nova X2",
+      "battery_hours": 12
+    }
+  },
+  {
+    "product_id": "TAB003",
+    "name": "Vertex Creator Tab",
+    "category": "tablet",
+    "brand": "Vertex",
+    "price": 45999,
+    "description": "Large-screen tablet for drawing, creative work and demanding applications.",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "display_inches": 12.4,
+      "processor": "Vertex P8",
+      "battery_hours": 9
+    }
+  },
+  {
+    "product_id": "TAB004",
+    "name": "Pine Study Tab",
+    "category": "tablet",
+    "brand": "Pine",
+    "price": 11999,
+    "description": "Affordable tablet for students, reading, video lessons and browsing.",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "display_inches": 10.1,
+      "processor": "Pine A4",
+      "battery_hours": 8
+    }
+  },
+  {
+    "product_id": "TAB005",
+    "name": "Orion Play Tab",
+    "category": "tablet",
+    "brand": "Orion",
+    "price": 24999,
+    "description": "Entertainment tablet for gaming, streaming and general-purpose use.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_inches": 11.0,
+      "processor": "Orion G6",
+      "battery_hours": 10
+    }
+  },
+  {
+    "product_id": "TAB006",
+    "name": "Aster Tab Mini",
+    "category": "tablet",
+    "brand": "Aster",
+    "price": 15999,
+    "description": "Compact tablet for reading, travel and light productivity.",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "display_inches": 8.7,
+      "processor": "Aster M5",
+      "battery_hours": 11
+    }
+  },
+  {
+    "product_id": "TAB007",
+    "name": "Nova Tab Max",
+    "category": "tablet",
+    "brand": "NovaTech",
+    "price": 38999,
+    "description": "Large-display tablet for multitasking, presentations and entertainment.",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inches": 12.0,
+      "processor": "Nova X3",
+      "battery_hours": 13
+    }
+  },
+  {
+    "product_id": "WAT001",
+    "name": "Aster Watch Active",
+    "category": "smartwatch",
+    "brand": "Aster",
+    "price": 3999,
+    "description": "Fitness smartwatch with GPS, activity tracking and water resistance for workouts.",
+    "specifications": {
+      "display": "AMOLED",
+      "battery_days": 7,
+      "gps": true,
+      "health_features": [
+        "heart rate",
+        "sleep tracking",
+        "step tracking"
+      ],
+      "water_resistance": "5 ATM"
+    }
+  },
+  {
+    "product_id": "WAT002",
+    "name": "Nova Watch Lite",
+    "category": "smartwatch",
+    "brand": "NovaTech",
+    "price": 2499,
+    "description": "Affordable smartwatch for notifications, step counting and basic health tracking.",
+    "specifications": {
+      "display": "LCD",
+      "battery_days": 10,
+      "gps": false,
+      "health_features": [
+        "heart rate",
+        "step tracking"
+      ],
+      "water_resistance": "IP67"
+    }
+  },
+  {
+    "product_id": "WAT003",
+    "name": "Vertex Watch Pro",
+    "category": "smartwatch",
+    "brand": "Vertex",
+    "price": 8999,
+    "description": "Advanced smartwatch with GPS, health monitoring and a bright AMOLED display.",
+    "specifications": {
+      "display": "AMOLED",
+      "battery_days": 5,
+      "gps": true,
+      "health_features": [
+        "heart rate",
+        "sleep tracking",
+        "SpO2",
+        "stress tracking"
+      ],
+      "water_resistance": "5 ATM"
+    }
+  },
+  {
+    "product_id": "WAT004",
+    "name": "Pine Fit Watch",
+    "category": "smartwatch",
+    "brand": "Pine",
+    "price": 1799,
+    "description": "Basic fitness watch for daily steps, sleep tracking and notifications.",
+    "specifications": {
+      "display": "LCD",
+      "battery_days": 12,
+      "gps": false,
+      "health_features": [
+        "step tracking",
+        "sleep tracking"
+      ],
+      "water_resistance": "IP67"
+    }
+  },
+  {
+    "product_id": "WAT005",
+    "name": "Orion Outdoor Watch",
+    "category": "smartwatch",
+    "brand": "Orion",
+    "price": 6999,
+    "description": "Outdoor-focused smartwatch with GPS, workout modes and water resistance.",
+    "specifications": {
+      "display": "AMOLED",
+      "battery_days": 8,
+      "gps": true,
+      "health_features": [
+        "heart rate",
+        "sleep tracking",
+        "SpO2"
+      ],
+      "water_resistance": "5 ATM"
+    }
+  }
+]
