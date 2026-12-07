@@ -38,21 +38,41 @@ def convert_amount(value, suffix=None):
     return int(amount)
 
 
+
 def extract_budget(text):
     """Extract an upper budget from common natural-language formats."""
     text = text.lower().replace(",", "")
 
-    pattern = (
+    # Handle budget corrections and direct budget declarations.
+    correction_pattern = (
+        r"(?:increase|raise|change|set|update|make)"
+        r"(?:\s+my)?\s+budget\s+(?:to|at|of)\s*"
+        r"(?:₹|rs\.?\s*)?"
+        r"(\d+(?:\.\d+)?)\s*(k|lakh|lac|l)?"
+    )
+
+    declaration_pattern = (
+        r"(?:my\s+budget\s+is|budget\s+is)\s*"
+        r"(?:₹|rs\.?\s*)?"
+        r"(\d+(?:\.\d+)?)\s*(k|lakh|lac|l)?"
+    )
+
+    general_pattern = (
         r"(?:under|below|within|upto|up to|budget(?:\s+of)?|"
         r"maximum(?:\s+of)?|less than)\s*"
         r"(?:₹|rs\.?\s*)?"
         r"(\d+(?:\.\d+)?)\s*(k|lakh|lac|l)?"
     )
 
-    match = re.search(pattern, text)
+    for pattern in [
+        correction_pattern,
+        declaration_pattern,
+        general_pattern
+    ]:
+        match = re.search(pattern, text)
 
-    if match:
-        return convert_amount(match.group(1), match.group(2))
+        if match:
+            return convert_amount(match.group(1), match.group(2))
 
     return None
 
