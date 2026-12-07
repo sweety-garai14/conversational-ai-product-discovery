@@ -50,7 +50,23 @@ def process_message(user_message, state=None):
 
     extracted["semantic_query"] = semantic_query
 
-    # Step 4: Update conversation state
+    # Step 4: Handle category changes
+    old_category = state.get("category")
+    new_category = extracted.get("category")
+    
+    if (
+        new_category
+        and old_category
+        and new_category != old_category
+    ):
+        # Clear specifications that belong to the old category
+        state["ram_gb"] = None
+        state["storage_gb"] = None
+    
+        # Clear old category-specific feature requirements
+        state["features"] = []
+    
+    # Update conversation state
     state = update_state(state, extracted)
 
     # Step 5: Ask for missing information
