@@ -12,7 +12,8 @@ def create_initial_state():
         "use_case": None,
         "last_results": [],
         "pending_action": None,
-        "awaiting_confirmation": False
+        "awaiting_confirmation": False,
+        "semantic_query": None
     }
 
 
@@ -34,6 +35,9 @@ def update_state(current_state, new_requirements):
         # Update feature requirements without duplicating them.
         if key == "features":
             updated_state[key] = list(set(updated_state[key] + value))
+
+        elif key == "semantic_query":
+            updated_state[key] = value
 
         else:
             updated_state[key] = value
