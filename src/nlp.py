@@ -40,6 +40,14 @@ def convert_amount(value, suffix=None):
 
 
 def extract_budget(text):
+    # Accept a standalone amount when the user provides only a number.
+    standalone_amount = re.fullmatch(
+        r"\s*[₹]?\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*",
+        text
+    )
+
+    if standalone_amount:
+        return int(float(standalone_amount.group(1).replace(",", "")))
     """Extract an upper budget from common natural-language formats."""
     text = text.lower().replace(",", "")
 

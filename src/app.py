@@ -11,6 +11,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from src.assistant import process_message
 from src.conversation import create_initial_state
+from src.shortlist import get_shortlist
 
 
 # Page configuration
@@ -44,6 +45,19 @@ with st.sidebar:
         st.session_state.conversation_state = create_initial_state()
         st.session_state.messages = []
         st.rerun()
+
+        st.divider()
+    st.subheader("❤️ Your Shortlist")
+
+    saved_products = get_shortlist()
+
+    if saved_products:
+        for product in saved_products:
+            st.write(f"**{product['name']}**")
+            st.write(f"Price: ₹{product['price']}")
+            st.caption(f"Product ID: {product['product_id']}")
+    else:
+        st.info("Your shortlist is empty.")
 
 
 # Display previous messages

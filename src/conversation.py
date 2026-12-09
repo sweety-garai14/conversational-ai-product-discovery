@@ -11,6 +11,7 @@ def create_initial_state():
         "features": [],
         "use_case": None,
         "last_results": [],
+        "selected_product": None,
         "pending_action": None,
         "awaiting_confirmation": False,
         "semantic_query": None
@@ -42,8 +43,10 @@ def update_state(current_state, new_requirements):
         else:
             updated_state[key] = value
 
-    # New requirements invalidate previously displayed search results.
+    # New requirements invalidate previously displayed results
+    # and any previously selected product.
     updated_state["last_results"] = []
+    updated_state["selected_product"] = None
 
     # A changed requirement invalidates any pending confirmation.
     updated_state["pending_action"] = None
